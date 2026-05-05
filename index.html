@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Darshit Calla | Frontend Developer & Co-Founder</title>
+    <meta name="description" content="Portfolio of Darshit Calla, a 19-year-old Frontend Developer and Co-Founder from Jodhpur, Rajasthan, India. Specialized in building immersive 3D web interfaces.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=Space+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+    
+    <!-- CSS Grid Overlay -->
+    <div class="grid-overlay"></div>
+    
+    <!-- Corner Brackets -->
+    <div class="corner-bracket top-left"></div>
+    <div class="corner-bracket top-right"></div>
+    <div class="corner-bracket bottom-left"></div>
+    <div class="corner-bracket bottom-right"></div>
+    
+    <!-- Custom Cursor -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <div class="logo">DC<span>_</span></div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content reveal">
+                <p class="tagline">Frontend Developer &middot; Jodhpur, India</p>
+                <h1 class="giant-heading">
+                    <span class="line-1">DARSHIT</span>
+                    <span class="line-2 outline-text">CALLA</span>
+                    <span class="line-3 highlight-text">BUILDS</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Co-founder. Builder. 19-year-old CS student turning ideas into interfaces. Currently pursuing B.Tech at JIET Jodhpur — building startups simultaneously.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary chamfered">View Work</a>
+                    <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+                </div>
+            </div>
+            
+            <!-- Floating Stats -->
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-num">15+</span>
+                    <span class="stat-label">/ Team Led</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">3</span>
+                    <span class="stat-label">/ NPTEL Certs</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">19</span>
+                    <span class="stat-label">/ Co-Founded</span>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <div class="line"></div>
+                <span>Scroll to explore</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding">
+            <div class="container grid-2">
+                <div class="about-text reveal">
+                    <p class="section-tag">// 001 — About</p>
+                    <h2 class="section-heading">RARE / <span class="outline-text">BREED.</span></h2>
+                    <p>Co-founded Camello at 19, building full HR & operations infrastructure from the ground up. I thrive at the intersection of technical architecture and product leadership.</p>
+                    <p>Currently pursuing B.Tech in Computer Science at JIET (2024–Present), balancing academic rigor with the fast-paced reality of building a startup.</p>
+                </div>
+                <div class="about-highlights reveal">
+                    <div class="highlight-box">
+                        <h3>⚡ Origin Story</h3>
+                        <p>Co-Founded Camello App at age 19–20. Built full HR & ops infrastructure from scratch.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <h3>🧠 Leadership</h3>
+                        <p>Led 15+ member cross-functional team as a student. Agile sprints, delivery, client comms.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <h3>📡 Network</h3>
+                        <p>107 LinkedIn connections. Member of coding and entrepreneurship clubs on campus.</p>
+                    </div>
+                    <div class="highlight-box">
+                        <h3>📚 Continuous Growth</h3>
+                        <p>Active learner: Python, Java, DSA, C++. 3 NPTEL certifications.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding">
+            <div class="container">
+                <h2 class="section-heading reveal">TECH / <span class="outline-text">STACK.</span></h2>
+                <div class="skills-grid reveal">
+                    <!-- Cards will be populated or defined here -->
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3>Frontend Core</h3>
+                        <div class="skill-tags">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span><span>Next.js</span><span>Three.js</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 4.5A2.5 2.5 0 0 1 6.5 7H20v10H6.5a2.5 2.5 0 0 1-2.5-2.5V4.5z"/></svg>
+                        </div>
+                        <h3>Languages</h3>
+                        <div class="skill-tags">
+                            <span>Python</span><span>Java</span><span>C++</span><span>DSA</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.77 3.77z"/></svg>
+                        </div>
+                        <h3>Tools & Workflow</h3>
+                        <div class="skill-tags">
+                            <span>Git</span><span>GitHub</span><span>Agile</span><span>Sprint Planning</span><span>Figma</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3>Professional</h3>
+                        <div class="skill-tags">
+                            <span>Team Leadership</span><span>Client Comms</span><span>Tech Docs</span><span>Delivery Mgmt</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                        </div>
+                        <h3>Focus Areas</h3>
+                        <div class="skill-tags">
+                            <span>Web Tech</span><span>DSA</span><span>Startup Ops</span><span>HR Infra</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3>Entrepreneurship</h3>
+                        <div class="skill-tags">
+                            <span>Product Building</span><span>Cross-func Teams</span><span>Zero→One</span><span>Startup Founding</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section-padding">
+            <div class="container">
+                <h2 class="section-heading reveal">BUILT / <span class="outline-text">REAL.</span></h2>
+                <div class="timeline reveal">
+                    <div class="timeline-row">
+                        <div class="timeline-time">
+                            <p>2023–Present</p>
+                            <p class="company">Camello App</p>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Co-Founder & Frontend Lead</h3>
+                            <p>Co-founded at 19, built HR & ops infrastructure from scratch, led 15+ member team.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-row">
+                        <div class="timeline-time">
+                            <p>2024–Present</p>
+                            <p class="company">JIET Group</p>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>B.Tech Computer Science (Pursuing)</h3>
+                            <p>Studying CS, Data Structures, and Web Technologies. Active in coding and entrepreneurship clubs while running a startup concurrently.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding">
+            <div class="container">
+                <h2 class="section-heading reveal">WHAT I'VE / <span class="outline-text">SHIPPED.</span></h2>
+                <div class="projects-grid reveal">
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3>CAMELLO APP</h3>
+                            <p>Co-founded, full-stack app, HR & ops infrastructure, 15+ team.</p>
+                            <span class="badge badge-purple">⚡ Co-Founded &middot; Age 19</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3>3D PORTFOLIO</h3>
+                            <p>Three.js particle systems, WebGL, antigravity animations.</p>
+                            <span class="badge badge-teal">🌐 Three.js &middot; WebGL</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3>FRONTEND EXPERIMENTS</h3>
+                            <p>React, Next.js, modern CSS experiments and micro-interactions.</p>
+                            <span class="badge badge-pink">🔬 Open to Collab</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section-padding">
+            <div class="container">
+                <h2 class="section-heading reveal">CERTIFIED / <span class="outline-text">SKILLS.</span></h2>
+                <div class="cert-grid reveal">
+                    <div class="cert-card">
+                        <span class="platform">NPTEL</span>
+                        <h3>Emotional Intelligence</h3>
+                        <p>Team Leadership & Developer Collaboration</p>
+                    </div>
+                    <div class="cert-card">
+                        <span class="platform">NPTEL</span>
+                        <h3>Project Management</h3>
+                        <p>Agile, Sprint Planning, Delivery Management</p>
+                    </div>
+                    <div class="cert-card">
+                        <span class="platform">NPTEL</span>
+                        <h3>Communication Skills</h3>
+                        <p>Client Communication, Tech Documentation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <h2 class="contact-heading reveal">LET'S / <span class="outline-text">BUILD</span> / TOGETHER.</h2>
+                <p class="contact-subtitle reveal">Open to Frontend Developer opportunities. If you're building something ambitious and need someone who codes, leads, and ships — let's talk.</p>
+                
+                <div class="contact-links reveal">
+                    <a href="https://linkedin.com/in/darshit-calla-2059b032a" class="contact-row" target="_blank">
+                        <span class="label">LinkedIn</span>
+                        <span class="value">linkedin.com/in/darshit-calla-2059b032a <span class="arrow">→</span></span>
+                    </a>
+                    <div class="contact-row">
+                        <span class="label">Location</span>
+                        <span class="value">Jodhpur, Rajasthan, India <span class="arrow">→</span></span>
+                    </div>
+                    <div class="contact-row">
+                        <span class="label">Status</span>
+                        <span class="value"><span class="dot teal"></span> Open to Frontend Developer Opportunities <span class="arrow">→</span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container">
+        <div class="footer-inner">
+            <div class="footer-left">
+                © 2025 Darshit Calla — All rights reserved
+            </div>
+            <div class="footer-right">
+                Built with Three.js &middot; Vanilla JS &middot; Ambition
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
